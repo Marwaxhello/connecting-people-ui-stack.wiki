@@ -8,17 +8,21 @@
 
 
 #### ZERO STATE🎞️
-<img width="465" alt="Scherm­afbeelding 2023-05-31 om 11 55 18" src="https://github.com/Marwaxhello/connecting-people-realtime-web-app/assets/112861144/99c089be-918a-4ae9-85aa-589751ae6742">
+<img width="500" alt="Screenshot 2023-06-04 at 15 09 50" src="https://github.com/Marwaxhello/connecting-people-ui-stack/assets/112861555/cbfaf847-063a-465b-a533-fae5587ea3f2">
+
 
 #### LOADING STATE🎞️
-<img width="467" alt="Scherm­afbeelding 2023-05-31 om 11 55 35" src="https://github.com/Marwaxhello/connecting-people-realtime-web-app/assets/112861144/f63ad33e-d596-466a-90ba-2dabaaba4130">
+<img width="500" alt="Screenshot 2023-06-04 at 15 10 22" src="https://github.com/Marwaxhello/connecting-people-ui-stack/assets/112861555/1e4514c8-ff8b-4e1c-b2b8-5d42168d8133">
+
 
 #### ERROR STATE🎞️
-<img width="471" alt="Scherm­afbeelding 2023-05-31 om 11 55 28" src="https://github.com/Marwaxhello/connecting-people-realtime-web-app/assets/112861144/3849360f-e424-43b3-8ea3-d7b11a3ba9a9">
+<img width="500" alt="Screenshot 2023-06-04 at 15 12 39" src="https://github.com/Marwaxhello/connecting-people-ui-stack/assets/112861555/4b113acf-66c6-402b-96cd-f0ec483d904a">
+
 
 #### TYPING STATE🎞️
-<img width="611" alt="Scherm­afbeelding 2023-05-31 om 11 55 44" src="https://github.com/Marwaxhello/connecting-people-realtime-web-app/assets/112861144/e5cde9f4-3df6-4237-8ee7-16ea7608560a">
+<img width="500" alt="Screenshot 2023-06-04 at 15 13 14" src="https://github.com/Marwaxhello/connecting-people-ui-stack/assets/112861555/9a3c6e2f-ccfe-414c-860c-dd42c6bdd9db">
 
 #### IDEAL STATE🎞️
-<img width="464" alt="Scherm­afbeelding 2023-05-31 om 11 56 00" src="https://github.com/Marwaxhello/connecting-people-realtime-web-app/assets/112861144/9c663cae-3cf5-46bc-984e-742216fa379d">
+<img width="500" alt="Screenshot 2023-06-04 at 15 13 14" src="https://github.com/Marwaxhello/connecting-people-ui-stack/assets/112861555/9a3c6e2f-ccfe-414c-860c-dd42c6bdd9db">
+
 

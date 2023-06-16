@@ -4,7 +4,7 @@
 
 <img width="500" alt="Screenshot 2023-06-04 at 14 04 19" src="https://github.com/Marwaxhello/connecting-people-ui-stack/assets/112861555/0a9b9493-8ef8-41c1-a58e-fc093d06d6d7">
 
-### ACTIVITY DIAGRAM / BREAKDOWNSCHETS💡
+### BREAKDOWNSCHETS💡
 
 
 #### ZERO STATE🎞️
